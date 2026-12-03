@@ -17,7 +17,7 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh chụp nhăn/cầm tay/nền; không có trang hãng có ảnh gói này → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác; đã bỏ ngày in trên gói",
@@ -56,6 +56,12 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T16:22:53.620Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
     }
   ],
   "submitted": {
@@ -65,5 +71,30 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T08:50:02.067Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T08:50:02.067Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/a66c90419bf0d71d376d826ad636e0c7d87f7de409807e739106c60714f960b1.webp"
+        ],
+        "from": [
+          "https://cdn2-retail-images.kiotviet.vn/2026/11/28/tram8/b0044ac878d14c809cfbe7a46018d680.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Trứng gà ăn liền Devi vị cay, đóng gói ăn ngay.\n\nQuy cách: 40 g · gói\nThương hiệu: Devi",
+        "from": null
+      }
+    },
+    "unexpectedChanges": {}
   }
 }

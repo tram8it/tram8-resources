@@ -17,17 +17,17 @@
     "description": "Kem Bliss Premium Gelato vị sữa chua phô mai (Cheese Yogurt).\n\nQuy cách: 330 g · hộp\nThương hiệu: Bliss\nBảo quản: ngăn đá, −18°C.",
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "UPLOADED",
+  "status": "READY",
   "image": {
     "decision": "REPLACE",
-    "reason": "chủ 23/11: ảnh nắp nhìn thẳng không đạt, phải nghiêng thấy rõ cỡ ly/hộp → vẽ lại bám ảnh chụp thật, bỏ tuyết bám và nền → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: không thấy khác biệt ở chữ/màu; đã bỏ dòng chữ rất nhỏ dưới tên vị (không đọc được trong ảnh)",
+    "reason": "chủ 03/12: kem Bliss không đồng bộ góc chụp → vẽ lại cùng một góc chuẩn cho cả dòng → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: không thấy khác biệt ở chữ/màu so với ảnh chụp thật",
     "source": {
       "aiGenerated": true,
       "tool": "Gemini API",
       "model": "gemini-nano-banana-2.1",
-      "generatedAt": "2026-11-23",
+      "generatedAt": "2026-12-03",
       "style": "flat clean packaging render (v17)",
-      "reference": "ảnh KiotViet chụp thật ly/hộp (23/11)"
+      "reference": "ảnh đã duyệt/ảnh chụp thật của SP + ảnh mẫu góc chuẩn (hộp Dừa Non / ly Rum Nho)"
     },
     "rubricVersion": "v18"
   },
@@ -86,10 +86,22 @@
       "by": "init",
       "status": "UPLOADED",
       "note": "current image/description changed in the Hub since review"
+    },
+    {
+      "at": "2026-12-03T16:25:44Z",
+      "by": "ai",
+      "status": "READY",
+      "note": "Gemini API redraw (attempt 4, gemini-nano-banana-2.1), checked by eye against references"
+    },
+    {
+      "at": "2026-12-03T16:26:05.497Z",
+      "by": "ai",
+      "status": "READY",
+      "note": "submitted to Hub review: description, image"
     }
   ],
   "submitted": {
-    "at": "2026-11-23T14:29:41.450Z",
+    "at": "2026-12-03T16:26:05.497Z",
     "fields": [
       "description",
       "image"

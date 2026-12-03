@@ -17,7 +17,7 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh nhân viên chụp (nền, cầm tay, sai đơn vị) → ảnh hãng đúng SP",
@@ -56,6 +56,12 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T16:22:53.620Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
     }
   ],
   "submitted": {
@@ -65,5 +71,31 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T09:22:12.953Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T09:22:12.953Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/814de06f2f7925158da64ab4edbab55ca53967a07e9e3868f2c0d6639595ec22.webp"
+        ],
+        "from": [
+          "https://cdn1-retail-images.kiotviet.vn/2026/11/28/tram8/6e049271583b443ca26c7f50cb61735a.jpeg",
+          "https://cdn1-retail-images.kiotviet.vn/2026/11/28/tram8/0c120cdfb58948fc85a85ed9308d717b.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Bánh xốp Kinder Bueno phủ sô cô la sữa, nhân kem sữa hạt phỉ; gói 2 thanh.\n\nQuy cách: 43 g · gói\nNhà sản xuất/thương hiệu: Ferrero · Kinder",
+        "from": null
+      }
+    },
+    "unexpectedChanges": {}
   }
 }

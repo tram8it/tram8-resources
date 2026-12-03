@@ -17,7 +17,7 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh chụp nhăn/cầm tay/nền; không có trang hãng có ảnh gói này → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác; đã bỏ ngày in trên gói",
@@ -56,6 +56,12 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T16:22:53.620Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
     }
   ],
   "submitted": {
@@ -65,5 +71,30 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T08:50:26.193Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T08:50:26.193Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/28283e2499f67cd6208b521192d9361150dfa2c8cad062ea18cecf5a77d92e40.webp"
+        ],
+        "from": [
+          "https://cdn2-retail-images.kiotviet.vn/2026/12/02/tram8/97efa0176434462a90cb46648588144a.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Kẹo cao su không đường Wrigley's Doublemint Refreshers hương bạc hà (Peppermint), hương thơm lâu.\n\nQuy cách: 40 g · lọ\nThương hiệu: Doublemint (Wrigley's)",
+        "from": ""
+      }
+    },
+    "unexpectedChanges": {}
   }
 }

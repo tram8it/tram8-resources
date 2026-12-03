@@ -17,7 +17,7 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh chụp tại cửa hàng; trang hãng không có ảnh đúng bao bì/đơn vị đang bán (hoặc chặn truy cập) → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác",
@@ -56,6 +56,12 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T16:22:53.620Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
     }
   ],
   "submitted": {
@@ -65,5 +71,30 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T09:22:16.533Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T09:22:16.533Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/5e5769232b6b37d36ae47af0ad21a09c3a719e1465f532124a5a909cbbfd775d.webp"
+        ],
+        "from": [
+          "https://cdn2-retail-images.kiotviet.vn/2026/11/28/tram8/596bc52efd234154ad25798418d02cf6.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Nước trà xanh hoa lài Pokka (Green Tea), đóng chai.\n\nQuy cách: 500 ml · chai\nThương hiệu: Pokka",
+        "from": null
+      }
+    },
+    "unexpectedChanges": {}
   }
 }

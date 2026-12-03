@@ -17,7 +17,7 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh chụp tại cửa hàng; trang hãng không có ảnh đúng bao bì/đơn vị đang bán (hoặc chặn truy cập) → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác",
@@ -56,6 +56,12 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T16:22:53.620Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
     }
   ],
   "submitted": {
@@ -65,5 +71,30 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T09:21:49.770Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T09:21:49.770Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/49cd4780a1fe5141f043bb5bf604dd2fbc0523ad72844d39038f4a23d354ae49.webp"
+        ],
+        "from": [
+          "https://cdn2-retail-images.kiotviet.vn/2026/04/23/tram8/e0e67ed2214c4b29a6e2df393bca9a9c.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Bánh mì 6 múi KIDO's Bakery nhân kem lá dứa.\n\nQuy cách: 80 g · cái\nNhà sản xuất/thương hiệu: KIDO · KIDO's Bakery",
+        "from": null
+      }
+    },
+    "unexpectedChanges": {}
   }
 }

@@ -17,7 +17,7 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh chụp tại cửa hàng; trang hãng không có ảnh đúng bao bì/đơn vị đang bán (hoặc chặn truy cập) → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác",
@@ -56,6 +56,12 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T16:22:53.620Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
     }
   ],
   "submitted": {
@@ -65,5 +71,30 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T09:22:09.918Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T09:22:09.918Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/3cd078debcab17e4d29835fda0522fdaf25edb01b25a126fe15ede98a4bc290f.webp"
+        ],
+        "from": [
+          "https://cdn1-retail-images.kiotviet.vn/2026/11/28/tram8/a0ecd19e3356410bbe985cabd7ac09ba.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Nutella – sản phẩm dạng phết chứa hạt phỉ và ca cao, hũ thủy tinh.\n\nQuy cách: 200 g · hũ\nNhà sản xuất/thương hiệu: Ferrero · Nutella",
+        "from": null
+      }
+    },
+    "unexpectedChanges": {}
   }
 }

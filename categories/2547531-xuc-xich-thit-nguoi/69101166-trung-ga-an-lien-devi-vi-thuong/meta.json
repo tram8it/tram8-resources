@@ -17,7 +17,7 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "CROP",
     "reason": "ảnh KiotViet đã là ảnh render sạch của gói; chỉ chuẩn hoá nền/khung",
@@ -49,6 +49,12 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T16:22:53.620Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
     }
   ],
   "submitted": {
@@ -58,5 +64,30 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T08:50:05.030Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T08:50:05.030Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/a6be6112593ac6c0e2adb2f1e8b1e6c04412d1277fe0502afe8913f3b61f9ca7.webp"
+        ],
+        "from": [
+          "https://cdn2-retail-images.kiotviet.vn/2026/11/28/tram8/545d38d03c2d4538869d37e3728fd0bc.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Trứng gà ăn liền Devi vị thường, đóng gói ăn ngay.\n\nQuy cách: quả · gói\nThương hiệu: Devi",
+        "from": null
+      }
+    },
+    "unexpectedChanges": {}
   }
 }

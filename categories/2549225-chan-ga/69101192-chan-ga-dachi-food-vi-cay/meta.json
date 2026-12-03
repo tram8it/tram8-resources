@@ -17,7 +17,7 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh chụp nhăn/cầm tay/nền; không có trang hãng có ảnh gói này → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác; đã bỏ ngày in trên gói",
@@ -56,6 +56,12 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T16:22:53.620Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
     }
   ],
   "submitted": {
@@ -65,5 +71,30 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T08:50:15.489Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T08:50:15.489Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/2aa7498d4dba1bec1bef452398a991c6a41c9b2bd55997fdbcfa9c6e42f34166.webp"
+        ],
+        "from": [
+          "https://cdn2-retail-images.kiotviet.vn/2026/11/28/tram8/da05e0cff7534127b41d8a3aee9564a3.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Chân gà Dachi Food vị cay, ăn liền. Sản phẩm của Dabaco Việt Nam.\n\nQuy cách: 40 g · gói\nNhà sản xuất: Dabaco Việt Nam",
+        "from": null
+      }
+    },
+    "unexpectedChanges": {}
   }
 }

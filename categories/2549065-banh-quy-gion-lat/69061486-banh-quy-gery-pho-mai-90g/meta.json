@@ -17,7 +17,7 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh chụp nhăn/cầm tay/nền; không có trang hãng có ảnh gói này → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác; đã bỏ ngày in trên gói",
@@ -56,6 +56,12 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T16:22:53.620Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
     }
   ],
   "submitted": {
@@ -65,5 +71,30 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T08:49:55.252Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T08:49:55.252Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/f973e613ccbadeb057aad561b1d8c8f934e90577995401ec39e4b87211377c6e.webp"
+        ],
+        "from": [
+          "https://cdn2-retail-images.kiotviet.vn/2026/11/26/tram8/f2b3b0bc9d474cac81f979325874113c.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Bánh quy giòn vị phô mai Gery Cheese Crackers của Garudafood.\n\nQuy cách: 90 g · gói\nThương hiệu: Gery (Garudafood)",
+        "from": null
+      }
+    },
+    "unexpectedChanges": {}
   }
 }

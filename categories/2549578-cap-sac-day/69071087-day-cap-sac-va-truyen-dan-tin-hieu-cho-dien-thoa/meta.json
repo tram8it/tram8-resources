@@ -17,7 +17,7 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh chụp tại cửa hàng; trang hãng không có ảnh đúng bao bì/đơn vị đang bán (hoặc chặn truy cập) → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác",
@@ -56,6 +56,12 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T16:22:53.620Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
     }
   ],
   "submitted": {
@@ -65,5 +71,31 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T09:21:59.772Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T09:21:59.772Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/6e2eeca7e663e253817aeb2d8358e4d25e308ffb1f5fc95375562de2d08b3296.webp"
+        ],
+        "from": [
+          "https://cdn1-retail-images.kiotviet.vn/2026/11/27/tram8/ff2ca6bed3cf4c189ff2c30f5df69917.jpeg",
+          "https://cdn1-retail-images.kiotviet.vn/2026/11/27/tram8/6face8c7639a4838807f13f76093e543.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Cáp sạc và truyền dữ liệu Hoco X120, USB-A sang Lightning, sạc 2.4A (12W), đuôi cáp gia cố, dài 1 m.\n\nQuy cách: dây\nThương hiệu: Hoco",
+        "from": ""
+      }
+    },
+    "unexpectedChanges": {}
   }
 }

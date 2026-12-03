@@ -17,7 +17,7 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh chụp tại cửa hàng; trang hãng không có ảnh đúng bao bì/đơn vị đang bán (hoặc chặn truy cập) → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác",
@@ -56,6 +56,12 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T16:22:53.620Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
     }
   ],
   "submitted": {
@@ -65,5 +71,30 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T09:22:02.862Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T09:22:02.862Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/05b84ce818936cfa38ccd2b8d3e59440fe5eb01568c94a3a012f5fd8bc3a3ea4.webp"
+        ],
+        "from": [
+          "https://cdn1-retail-images.kiotviet.vn/2026/11/27/tram8/0c98250f4f6f4db3b57909733687c96a.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Tai nghe có dây Hoco M101, jack 3,5 mm, dùng cho điện thoại, máy tính. Không bluetooth.\n\nQuy cách: hộp\nThương hiệu: Hoco",
+        "from": ""
+      }
+    },
+    "unexpectedChanges": {}
   }
 }

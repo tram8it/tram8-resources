@@ -17,7 +17,7 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh chụp tại cửa hàng; trang hãng không có ảnh đúng bao bì/đơn vị đang bán (hoặc chặn truy cập) → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác",
@@ -56,6 +56,12 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T16:22:53.620Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
     }
   ],
   "submitted": {
@@ -65,5 +71,30 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T09:22:23.863Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T09:22:23.863Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/a0408f9d77dc951ea2e3dc3d425b37e75d15f8079a661474480234296bef496a.webp"
+        ],
+        "from": [
+          "https://cdn1-retail-images.kiotviet.vn/2026/12/02/tram8/26ed8b2c4d234ab9a0ad371bad3edcc7.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Bia Tiger lon 250 ml, phiên bản giới hạn Cool Pack.\n\nQuy cách: 250 ml · lon\nThương hiệu: Tiger",
+        "from": null
+      }
+    },
+    "unexpectedChanges": {}
   }
 }

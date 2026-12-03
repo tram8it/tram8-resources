@@ -17,7 +17,7 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh chụp tại cửa hàng; trang hãng không có ảnh đúng bao bì/đơn vị đang bán (hoặc chặn truy cập) → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác",
@@ -56,6 +56,12 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T16:22:53.620Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
     }
   ],
   "submitted": {
@@ -65,5 +71,30 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T09:22:20.665Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T09:22:20.665Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/05a63d8ec720d2fe9a6dc80e31657f1a5a3c9416e33842f26370f6de46a081da.webp"
+        ],
+        "from": [
+          "https://cdn2-retail-images.kiotviet.vn/2026/11/28/tram8/dbce5c3170c2477eb183d7289c1919eb.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Nước ngọt có gas Pepsi lon 235 ml, phiên bản đặc biệt Tết (lon vàng).\n\nQuy cách: 235 ml · lon\nNhà sản xuất/thương hiệu: Suntory PepsiCo Việt Nam · Pepsi",
+        "from": null
+      }
+    },
+    "unexpectedChanges": {}
   }
 }
