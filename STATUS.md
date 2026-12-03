@@ -244,8 +244,6 @@ Thứ tự làm: từ trên xuống (doanh số 90 ngày giảm dần). `xong` =
 
 - categories/2533440-do-dung-khac/65089127-ke-trung-bay-bang-giay-25-4-39-1-1400-standee-25: NO_CHANGE requires both decisions KEEP
 - categories/2533440-do-dung-khac/67918470-phi-van-chuyen: NO_CHANGE requires both decisions KEEP
-- categories/2544186-banh-ngot/65131885-banh-tuoi-ca-bao-takoyaki-xot-nhat-ban-kido-55g: reviewed but image/description decision missing
-- categories/2544186-banh-ngot/65131926-banh-cha-bong-xot-pizza-y: reviewed but image/description decision missing
 - categories/2544186-banh-ngot/65132537-kd-bmt-o-dai-bo-sua-80gr-x-50g-cai: reviewed but image/description decision missing
 - categories/2547533-thuc-pham-che-bien-san/66405418-ngay-ra-dong: NO_CHANGE requires both decisions KEEP
 - categories/2548802-banh-bong-lan-pho-mai/67574198-banh-bong-lan-tam-giac-vi-socla: NO_CHANGE requires both decisions KEEP
@@ -262,6 +260,5 @@ Thứ tự làm: từ trên xuống (doanh số 90 ngày giảm dần). `xong` =
 - categories/2549263-socola-thanh/65267693-so-co-la-tim-46-38g-thanh: NO_CHANGE requires both decisions KEEP
 - categories/2549263-socola-thanh/65267694-socola-yen-mach-44-41g-thanh: NO_CHANGE requires both decisions KEEP
 - categories/2549263-socola-thanh/65267695-so-co-la-sua-44-40g-thanh: NO_CHANGE requires both decisions KEEP
-- categories/2549274-keo-deo-jelly/69109443-keo-deo-hai-ha-jelly-chip-chip-goi-40g: reviewed but image/description decision missing
 - categories/2549347-bun-hu-tieu-an-lien/66921899-bun-oc-lieu-chau-vi-rau-luosifen-king: NO_CHANGE requires both decisions KEEP
 - categories/2549391-rong-bien-an-lien/68030135-bbg-rong-bien-cha-bong-tom-30g: NO_CHANGE requires both decisions KEEP
