@@ -17,24 +17,24 @@
     "description": null,
     "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "IN_PROGRESS",
+  "status": "READY",
   "image": {
     "decision": "REPLACE",
-    "reason": "ảnh nhân viên chụp 2 chai, lóa, nền tối → ảnh hãng cùng bao bì (TEA+ Plus Xanh 450ml)",
+    "reason": "ảnh chụp tại cửa hàng; trang hãng không có ảnh đúng bao bì/đơn vị đang bán (hoặc chặn truy cập) → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác",
     "source": {
-      "url": "https://api.suntorypepsico.vn/assets/a802aa73-ce70-4a10-aa39-dc7fa3382e26",
-      "page": "https://www.suntorypepsico.vn/thuong-hieu-cua-chung-toi/tea-9",
-      "fetchedAt": "2026-11-23"
+      "aiGenerated": true,
+      "tool": "Gemini API",
+      "model": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-03",
+      "style": "flat clean packaging render (v17)",
+      "reference": "ảnh KiotViet (ảnh nhân viên chụp)"
     },
     "rubricVersion": "v18"
   },
   "description": {
     "decision": "WRITE_NEW",
-    "reason": "D1: chưa có mô tả; theo chữ trên chai và trang hãng",
-    "source": {
-      "url": "https://www.suntorypepsico.vn/thuong-hieu-cua-chung-toi/tea-9",
-      "fetchedAt": "2026-11-23"
-    },
+    "reason": "D1: chưa có mô tả; viết theo chữ trên bao bì và tên KiotViet, không thêm dữ kiện",
+    "source": null,
     "rubricVersion": "v4"
   },
   "question": null,
@@ -62,10 +62,22 @@
       "by": "owner",
       "status": "IN_PROGRESS",
       "note": "rejected on Hub by AU KHUONG DUY: Ô long xanh có vẻ k đúng hình"
+    },
+    {
+      "at": "2026-12-03T08:53:22Z",
+      "by": "ai",
+      "status": "READY",
+      "note": "Gemini API redraw (attempt 1, gemini-nano-banana-2.1), checked by eye against references"
+    },
+    {
+      "at": "2026-12-03T08:53:30.758Z",
+      "by": "ai",
+      "status": "READY",
+      "note": "submitted to Hub review: description, image"
     }
   ],
   "submitted": {
-    "at": "2026-11-23T11:51:59.327Z",
+    "at": "2026-12-03T08:53:30.758Z",
     "fields": [
       "description",
       "image"

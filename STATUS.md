@@ -2,7 +2,7 @@
 
 > Sinh tự động bởi `node tools/status.mjs`. **Không sửa tay.** Nguồn sự thật là `meta.json` của từng SP.
 
-Tổng 2874 SP · đã xem 2859 (99%) · xong 2791 · chờ chủ duyệt 16 · cần chụp 4 · hỏi chủ 3
+Tổng 2874 SP · đã xem 2874 (100%) · xong 2791 · chờ chủ duyệt 32 · cần chụp 4 · hỏi chủ 3
 
 Thứ tự làm: từ trên xuống (doanh số 90 ngày giảm dần). `xong` = giữ nguyên + đã lên web.
 
@@ -14,7 +14,7 @@ Thứ tự làm: từ trên xuống (doanh số 90 ngày giảm dần). `xong` =
 | 4 | Socola thanh | 0.0tr | 53 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 46 |
 | 5 | Kẹo dẻo / jelly | 0.0tr | 51 | 0 | 0 | 5 | 1 | 0 | 1 | 0 | 44 |
 | 6 | Viên ngậm thảo mộc / bạc hà | 0.0tr | 48 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 47 |
-| 7 | Trà đóng chai | 0.0tr | 46 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 44 |
+| 7 | Trà đóng chai | 0.0tr | 46 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 44 |
 | 8 | Kẹo cao su / singum | 0.0tr | 45 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 44 |
 | 9 | Snack đậu phộng / hạt‑đậu | 0.0tr | 39 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 36 |
 | 10 | Mì ly / tô / cốc | 0.0tr | 38 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 38 |
@@ -24,7 +24,7 @@ Thứ tự làm: từ trên xuống (doanh số 90 ngày giảm dần). `xong` =
 | 14 | Bánh quy kem / kẹp kem | 0.0tr | 34 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 33 |
 | 15 | Nước trái cây / ép | 0.0tr | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 36 |
 | 16 | Kem ly / cốc / hộp nhỏ | 0.0tr | 32 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 32 |
-| 17 | Lager Phổ Thông | 0.0tr | 30 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 29 |
+| 17 | Lager Phổ Thông | 0.0tr | 30 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 29 |
 | 18 | Mì gói | 0.0tr | 30 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 29 |
 | 19 | Sữa chua uống | 0.0tr | 30 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 29 |
 | 20 | Snack phồng tôm/mực/cua | 0.0tr | 29 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 28 |
@@ -44,7 +44,7 @@ Thứ tự làm: từ trên xuống (doanh số 90 ngày giảm dần). `xong` =
 | 34 | Khô mực | 0.0tr | 23 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 |
 | 35 | Mì trộn / mì khô / spaghetti (Ly/Tô/Cốc) | 0.0tr | 23 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 |
 | 36 | Bánh quế / bánh cuộn (wafer roll) | 0.0tr | 22 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 |
-| 37 | Bánh que chấm socola | 0.0tr | 22 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 21 |
+| 37 | Bánh que chấm socola | 0.0tr | 22 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 21 |
 | 38 | Soda / nước trái cây có gas | 0.0tr | 22 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 |
 | 39 | Xúc xích tiệt trùng | 0.0tr | 22 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 |
 | 40 | Lăn khử mùi | 0.0tr | 22 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 22 |
@@ -68,7 +68,7 @@ Thứ tự làm: từ trên xuống (doanh số 90 ngày giảm dần). `xong` =
 | 58 | Bánh bông lan & phô mai | 0.0tr | 16 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 15 |
 | 59 | Bánh gạo / cơm cháy / bánh ngọt | 0.0tr | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 |
 | 60 | Món ăn no | 0.0tr | 16 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 15 |
-| 61 | Cáp sạc & dây | 0.0tr | 16 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
+| 61 | Cáp sạc & dây | 0.0tr | 16 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 15 |
 | 62 | Kombucha / lên men | 0.0tr | 16 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 15 |
 | 63 | Mặt nạ | 0.0tr | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 |
 | 64 | Xịt khử mùi | 0.0tr | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 |
@@ -82,12 +82,12 @@ Thứ tự làm: từ trên xuống (doanh số 90 ngày giảm dần). `xong` =
 | 72 | Pizza | 0.0tr | 15 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 10 |
 | 73 | Xúc xích lắc & snack | 0.0tr | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
 | 74 | Trái cây tươi | 0.0tr | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
-| 75 | Củ / bộ sạc | 0.0tr | 14 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 13 |
+| 75 | Củ / bộ sạc | 0.0tr | 14 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 13 |
 | 76 | Khô bò | 0.0tr | 14 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 11 |
 | 77 | Sữa tắm | 0.0tr | 14 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 13 |
 | 78 | Kem ốc quế | 0.0tr | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 14 |
 | 79 | Ô mai - Xí muội | 0.0tr | 14 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 13 |
-| 80 | Nước ngọt có gas | 0.0tr | 13 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 12 |
+| 80 | Nước ngọt có gas | 0.0tr | 13 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 12 |
 | 81 | Tokbokki & bánh gạo Hàn | 0.0tr | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 13 |
 | 82 | Bánh mì kem tươi | 0.0tr | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 13 |
 | 83 | Hoa quả sấy | 0.0tr | 14 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 12 |
@@ -130,7 +130,7 @@ Thứ tự làm: từ trên xuống (doanh số 90 ngày giảm dần). `xong` =
 | 120 | Trà sữa | 0.0tr | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
 | 121 | Dụng cụ móng | 0.0tr | 7 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 6 |
 | 122 | Dụng cụ sơ cứu | 0.0tr | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
-| 123 | Bánh ngọt | 0.0tr | 7 | 3 | 0 | 0 | 3 | 0 | 0 | 0 | 1 |
+| 123 | Bánh ngọt | 0.0tr | 7 | 0 | 0 | 0 | 3 | 0 | 3 | 0 | 1 |
 | 124 | Bắp & khoai giòn | 0.0tr | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
 | 125 | Da cá / Da heo | 0.0tr | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
 | 126 | Snack khoai mì / khoai lang | 0.0tr | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
@@ -147,7 +147,7 @@ Thứ tự làm: từ trên xuống (doanh số 90 ngày giảm dần). `xong` =
 | 137 | Thịt & hải sản ăn liền | 0.0tr | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 | 138 | Dầu gội khô | 0.0tr | 6 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 139 | Dầu xả | 0.0tr | 6 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 4 |
-| 140 | Tai nghe | 0.0tr | 6 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+| 140 | Tai nghe | 0.0tr | 6 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 3 |
 | 141 | Nước dừa / thạch uống | 0.0tr | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 | 142 | Kem viên / kim cương | 0.0tr | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 | 143 | Kẹo mút | 0.0tr | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
@@ -204,13 +204,13 @@ Thứ tự làm: từ trên xuống (doanh số 90 ngày giảm dần). `xong` =
 | 194 | Khẩu trang y tế | 0.0tr | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | 195 | Nem chua | 0.0tr | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
 | 196 | Makgeolli | 0.0tr | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| 197 | Không cồn 0.0 | 0.0tr | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 197 | Không cồn 0.0 | 0.0tr | 2 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
 | 198 | Bánh mì ngọt / mềm | 0.0tr | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | 199 | Dịch vụ | 0.0tr | 2 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | 200 | Văn phòng phẩm | 0.0tr | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | 201 | Sữa chua | 0.0tr | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | 202 | Đồ nội địa Trung | 0.0tr | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| 203 | Chocolate | 0.0tr | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 203 | Chocolate | 0.0tr | 2 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
 | 204 | Bánh mì sandwich (ổ/lạt) | 0.0tr | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | 205 | Thanh cua / surimi | 0.0tr | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 206 | Chỉ nha khoa | 0.0tr | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
@@ -238,7 +238,7 @@ Thứ tự làm: từ trên xuống (doanh số 90 ngày giảm dần). `xong` =
 | 228 | Bàn chải - Du lịch/combo | 0.0tr | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 229 | Rau củ & Trái cây tươi | 0.0tr | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 230 | BVS hàng ngày | 0.0tr | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 231 | Sữa và các sản phẩm từ sữa | 0.0tr | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 231 | Sữa và các sản phẩm từ sữa | 0.0tr | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 
 ## ⚠️ Bản ghi lỗi
 
