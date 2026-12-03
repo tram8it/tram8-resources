@@ -13,11 +13,11 @@
   },
   "revenue90d": 0,
   "current": {
-    "imageUrl": "https://cdn1-retail-images.kiotviet.vn/2026/11/22/tram8/3da35181d2954f88b5bf19e6103293f3.jpeg",
-    "description": null,
-    "exportedAt": "2026-11-23T14:10:17.030Z"
+    "imageUrl": "https://img.tram8.vn/products/459e74de1473d5ba46be485b068a155d3fc6b3d91d6dd12f1b4007ef0a43f1ba.webp",
+    "description": "Xí muội mơ Khom Fai (Dried Plum Pieces). Hàng Thái Lan.\n\nQuy cách: 50 g · gói\nThương hiệu: Khom Fai",
+    "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh chụp nền bàn/cầm tay; không có ảnh hãng truy cập được → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác",
@@ -56,6 +56,18 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T08:28:40.048Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
+    },
+    {
+      "at": "2026-12-03T08:29:03.313Z",
+      "by": "init",
+      "status": "UPLOADED",
+      "note": "current image/description changed in the Hub since review"
     }
   ],
   "submitted": {
@@ -65,5 +77,30 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T08:27:02.813Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T08:27:02.813Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/459e74de1473d5ba46be485b068a155d3fc6b3d91d6dd12f1b4007ef0a43f1ba.webp"
+        ],
+        "from": [
+          "https://cdn1-retail-images.kiotviet.vn/2026/11/22/tram8/3da35181d2954f88b5bf19e6103293f3.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Xí muội mơ Khom Fai (Dried Plum Pieces). Hàng Thái Lan.\n\nQuy cách: 50 g · gói\nThương hiệu: Khom Fai",
+        "from": null
+      }
+    },
+    "unexpectedChanges": {}
   }
 }

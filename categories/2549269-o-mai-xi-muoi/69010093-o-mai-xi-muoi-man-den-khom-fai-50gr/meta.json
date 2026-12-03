@@ -13,11 +13,11 @@
   },
   "revenue90d": 0,
   "current": {
-    "imageUrl": "https://cdn2-retail-images.kiotviet.vn/2026/11/22/tram8/48264f21ffe64eefb2b21ddff6fc089d.jpeg",
-    "description": null,
-    "exportedAt": "2026-11-23T14:10:17.030Z"
+    "imageUrl": "https://img.tram8.vn/products/b404e13c09e36df4b3aa76cc6dfec5e1ccd75e6a697f59a9a8e696d5b23889d3.webp",
+    "description": "Ô mai (xí muội) mận đen Khom Fai (Black Plum). Hàng Thái Lan.\n\nQuy cách: 50 g · gói\nThương hiệu: Khom Fai",
+    "exportedAt": "2026-12-03T08:29:02.538Z"
   },
-  "status": "READY",
+  "status": "UPLOADED",
   "image": {
     "decision": "REPLACE",
     "reason": "ảnh chụp nền bàn/cầm tay; không có ảnh hãng truy cập được → Gemini vẽ lại từ ảnh mẫu (v12–v15); đã so chữ/logo với mẫu. Khác gói thật: chữ nhỏ vẽ lại có thể khác",
@@ -56,6 +56,18 @@
       "by": "ai",
       "status": "READY",
       "note": "submitted to Hub review: description, image"
+    },
+    {
+      "at": "2026-12-03T08:28:40.048Z",
+      "by": "owner",
+      "status": "UPLOADED",
+      "note": "applied on Hub by AU KHUONG DUY"
+    },
+    {
+      "at": "2026-12-03T08:29:03.313Z",
+      "by": "init",
+      "status": "UPLOADED",
+      "note": "current image/description changed in the Hub since review"
     }
   ],
   "submitted": {
@@ -65,5 +77,31 @@
       "image"
     ],
     "hubStatus": "PENDING"
+  },
+  "review": {
+    "status": "APPLIED",
+    "reviewedBy": "AU KHUONG DUY",
+    "reviewedAt": "2026-12-03T08:27:12.983Z",
+    "note": null
+  },
+  "uploaded": {
+    "at": "2026-12-03T08:27:12.983Z",
+    "by": "AU KHUONG DUY",
+    "kiotviet": {
+      "images": {
+        "to": [
+          "https://img.tram8.vn/products/b404e13c09e36df4b3aa76cc6dfec5e1ccd75e6a697f59a9a8e696d5b23889d3.webp"
+        ],
+        "from": [
+          "https://cdn2-retail-images.kiotviet.vn/2026/11/22/tram8/48264f21ffe64eefb2b21ddff6fc089d.jpeg",
+          "https://cdn2-retail-images.kiotviet.vn/2026/11/22/tram8/9172168691764beebda8f1de4e9c5df1.jpeg"
+        ]
+      },
+      "description": {
+        "to": "Ô mai (xí muội) mận đen Khom Fai (Black Plum). Hàng Thái Lan.\n\nQuy cách: 50 g · gói\nThương hiệu: Khom Fai",
+        "from": null
+      }
+    },
+    "unexpectedChanges": {}
   }
 }
